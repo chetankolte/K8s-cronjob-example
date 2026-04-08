@@ -8,6 +8,7 @@ class CronExampleApplicationTests {
 
 	@Test
 	void contextLoads() {
+		
 	}
 
 }
